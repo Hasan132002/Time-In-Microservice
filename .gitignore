@@ -1,0 +1,22 @@
+node_modules/
+.env
+coverage/
+dist/
+*.log
+
+# Claude
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test
+*.tmp
